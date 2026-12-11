@@ -1,6 +1,6 @@
 # Bending Reality
 
-Browser-based 10-slide presentation for the TRUE NORTH Snap Spectacles Hackathon project.
+Browser-based 10-slide presentation for the Snap Spectacles Hackathon project.
 
 ## Run
 
