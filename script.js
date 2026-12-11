@@ -7,8 +7,8 @@ const MEDIA = {
   "capture-demo.mp4": "assets/videos/capture-demo.mp4",
   "texture-demo.mp4": "assets/videos/texture-demo.mp4",
   "remix-demo.mp4": "assets/videos/remix-demo.mp4",
-  "compass-demo.mp4": "assets/videos/compass-demo.mp4",
-  "reprojection-demo.mp4": "assets/videos/reprojection-demo.mp4"
+  "compass-demo.mp4": "assets/videos/capturing.mp4",
+  "reprojection-demo.mp4": "assets/videos/portal-demo.mp4"
 };
 
 const slides = [...document.querySelectorAll(".slide")];

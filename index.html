@@ -3,14 +3,14 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Bending Reality</title>
+    
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <main class="deck" aria-label="Bending Reality presentation">
+    <main class="deck" aria-label="Ceeramic Compass presentation">
       <!-- 01 — TITLE: the published Spline scene remains a live full-slide background. -->
       <section class="slide title-slide is-active" data-slide="1" aria-label="Title">
         <script
@@ -23,8 +23,12 @@
           ></spline-viewer>
         </div>
         <div class="title-shade"></div>
+        <img
+          class="title-logo"
+          src="assets/ceramic-compass.svg"
+          alt="Ceramic Compass"
+        />
         <header class="title-copy">
-          <h1>BENDING<br />REALITY</h1>
           <p class="tagline"
             >Capture objects. Collect textures.<br />Mix up your reality.</p
           >
@@ -39,12 +43,10 @@
             <h2>What if the world around you was just raw material?</h2>
             <div class="body-copy">
               <p
-                >Every object is a shape.<br />Every surface is a texture.<br />Every
-                environment is a library.</p
+      
               >
               <p
-                >What if we could collect these materials, pull them apart and use
-                them to transform the objects around us?</p
+                >The whole idea is about the journey. The physical environment is the inspiration.</p
               >
             </div>
           </header>
@@ -82,7 +84,8 @@
           <header class="copy-block">
             <p class="eyebrow"><span class="accent-number">02</span> / LIBRARY</p>
             <h2>Turn the world into a material library.</h2>
-            <p class="lead">The environment becomes the source material.</p>
+            <p class="lead">A lightweight tool for interior designers, tourists or artists to think of a way to explore the local environment through object and material relation for stand alone re-texturising 
+</p>
           </header>
           <figure
             class="visual transfer-visual"
@@ -122,7 +125,7 @@
             </p>
           </figure>
           <p class="result-line"
-            >The result: a new material identity for an existing object.</p
+            ></p
           >
         </div>
       </section>
@@ -195,7 +198,7 @@
       <section class="slide split-slide" data-slide="5" aria-label="Capture">
         <header class="copy-block">
           <p class="eyebrow">04 / CAPTURE</p>
-          <h2>Everything starts with a shape.</h2>
+          <h2>Explore Cities.</h2>
         </header>
         <div class="media-layout">
           <figure class="video-placeholder" data-video-slot="capture-demo.mp4">
@@ -344,10 +347,15 @@
         <div class="before-after">
           <figure>
             <span class="eyebrow">01 / ORIGINAL</span>
-            <svg viewBox="0 0 280 280">
-              <path d="M140 25l100 58v116l-100 58-100-58V83Z" />
-              <path d="M140 25v232M40 83l100 58l100-58M40 199l100-58l100 58" />
-            </svg>
+            <video
+              class="original-video"
+              src="assets/videos/portal-demo.mp4"
+              muted
+              loop
+              autoplay
+              playsinline
+              aria-label="Original transformation demonstration"
+            ></video>
           </figure>
           <span class="sequence-arrow">→</span>
           <figure>
@@ -376,13 +384,6 @@
             </div>
           </figure>
         </div>
-        <figure class="video-placeholder reprojection-video" data-video-slot="reprojection-demo.mp4">
-          <video muted loop playsinline aria-label="Final reprojection demonstration"></video>
-          <div class="placeholder-ui">
-            <span class="play-icon"></span>
-            <span>INSERT FINAL REPROJECTION DEMO</span>
-          </div>
-        </figure>
       </section>
 
       <!-- 10 — BIGGER IDEA -->
